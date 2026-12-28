@@ -1512,25 +1512,6 @@
         133
       ],
       "aplicar_auto": false
-    },
-    {
-      "id": "E18",
-      "tipo": "EQUIVALENCIA_PROPUESTA",
-      "origen": [
-        "MA150",
-        "MA146"
-      ],
-      "destino": "MA359",
-      "regla": "TODAS",
-      "estado": "NO_RECOMENDAR_DIRECTA",
-      "coincidencias": "La asignatura Álgebra aborda sucesiones/progresiones; conviene cotejar cálculo integral para series e integrales impropias.",
-      "brechas": "MA359 exige series convergentes, Taylor/Maclaurin/Fourier, integrales impropias, Heaviside/Dirac, transformada y convolución; MA150 ya integra homologación MA357.",
-      "condiciones": "No doble reconocer MA150. Solo revisión de evidencia adicional si el comité establece regla explícita.",
-      "paginas_2027": [
-        120,
-        122
-      ],
-      "aplicar_auto": false
     }
   ],
   "sin_homologacion": [
@@ -1584,8 +1565,7 @@
       "nombre": "Álgebra",
       "estado_plan": "Sin homologación declarada",
       "propuestas": [
-        "E04",
-        "E18"
+        "E04"
       ],
       "observacion": "No se incorpora automáticamente al nuevo plan."
     },
