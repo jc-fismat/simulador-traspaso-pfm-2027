@@ -12,3 +12,7 @@ Sitio estático HTML5, CSS y JavaScript compatible con GitHub Pages. No contiene
 AES-256-GCM con nonce y salt aleatorios; HKDF-SHA256 derivada del RUT normalizado y un código aleatorio de 144 bits. El RUT solo no permite descifrar. Se comprueba autenticidad y versión de reglas. No añadir analítica ni scripts externos. Si cambia la matriz, regenerar los paquetes.
 
 Verde: homologación oficial simulada. Amarillo: equivalencia potencial, nunca aprobación oficial. Morado: requiere validar el código, plan, evidencia o no se recomienda directa. Gris: pendiente. El plan 2017v1 no está expresamente incluido en la tabla de homologación oficial y requiere validar su aplicabilidad. El avance es orientativo, no confirma oferta, cupos, prerrequisitos ni egreso.
+
+## Identidad visual
+
+Paleta principal del [Manual de Normas Gráficas de la UTA (2017), p. 14](https://www.uta.cl/wp-content/uploads/2018/12/Manual-Normas-Graficas_UTA2017.pdf): azul oscuro #22213F, azul #678FCA, amarillo #DEB01F. El escudo de la carrera corresponde al original facilitado por Jefatura. Los colores de los estados de avance tienen una función semántica y son independientes de la identidad corporativa.
